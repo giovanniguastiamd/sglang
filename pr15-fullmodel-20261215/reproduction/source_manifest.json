@@ -1,0 +1,39 @@
+{
+  "base_sha": "ea20e49577b9e4b9e2990553bb8dcd9e7ef54c89",
+  "candidate_commit": "aca0e3a9f1a63c9d405928e1b831e557069883fc",
+  "public_head": "d98e3c3ae8d7aa61e5a60477e1606741a69bd27a",
+  "source_hashes": {
+    "A": {
+      ".github/pull_request_template.md": "2529521da91e9de7761064b7bb1be9b5596202285377ae1742fa469afcd02515",
+      ".pre-commit-config.yaml": "9670a1e8c98c2ae1402a02b0842cf02d9d18a3f5ae9d4f5a147b25fd5c152e07",
+      "docs/docs/developer_guide/contribution_guide.mdx": "6d1282d1ceb4dc873777f02015ecb6102967272c2889c5f565b3b4711d938bf6",
+      "python/sglang/benchmark/model_batch.py": "7cdc89d380d8a6297a9abeed9013226a128e145dcaea800937c49acea5d8b3d3",
+      "python/sglang/benchmark/options.py": "9f5453c4289bba3d7215727a314d62b3ed62b9955a6b0f97ae875f034776d9c2",
+      "python/sglang/kernels/ops/gemm/hc_fused_flydsl.py": "e2e8da3e9f20fa28d33b3200354a1110be5150ad719edad9e47ea5ca31dd3621",
+      "python/sglang/srt/layers/hyperconnection.py": "5c0db23e24d7983c0215d846c3acf98d56b037dfd76756d101de091fb28f4f7f",
+      "python/sglang/srt/model_executor/cuda_graph_config.py": "e88ae77e37167eeafa3de3a1d744a96cc59cabccce3a3b5dfdb677961071d992",
+      "python/sglang/srt/model_executor/model_runner.py": "c6eb0f16c6c579fc4bbe1f1cb7f74c9a5ac5d8b355b7018aab1e6e016a8c1e08",
+      "python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py": "39f73ae29e937ed89206f832435ffd68be4d330a2382c2a22dd0ec6bf454b8c4",
+      "test/registered/kernels/ops/gemm/test_hc_fused_flydsl.py": "524648dcd0ec7beaa80aac6a998b3e9769c6c66129ec809558820550ef63d2bc"
+    },
+    "B": {
+      ".github/pull_request_template.md": "2529521da91e9de7761064b7bb1be9b5596202285377ae1742fa469afcd02515",
+      ".pre-commit-config.yaml": "9670a1e8c98c2ae1402a02b0842cf02d9d18a3f5ae9d4f5a147b25fd5c152e07",
+      "benchmark/kernels/bench_hc_fused_schedule.py": "c540e2a93f77ca5e2f81a3132ee0c8e713effedb3dd8649f3e0fcca80cbd3ebd",
+      "docs/docs/developer_guide/contribution_guide.mdx": "6d1282d1ceb4dc873777f02015ecb6102967272c2889c5f565b3b4711d938bf6",
+      "python/sglang/benchmark/model_batch.py": "7cdc89d380d8a6297a9abeed9013226a128e145dcaea800937c49acea5d8b3d3",
+      "python/sglang/benchmark/options.py": "9f5453c4289bba3d7215727a314d62b3ed62b9955a6b0f97ae875f034776d9c2",
+      "python/sglang/kernels/ops/gemm/hc_fused_flydsl.py": "5df84d6fbd89a6d12684cb6ca485ebaa13bf53946393e4e316977d8da094cdbe",
+      "python/sglang/srt/layers/hyperconnection.py": "5c0db23e24d7983c0215d846c3acf98d56b037dfd76756d101de091fb28f4f7f",
+      "python/sglang/srt/model_executor/cuda_graph_config.py": "e88ae77e37167eeafa3de3a1d744a96cc59cabccce3a3b5dfdb677961071d992",
+      "python/sglang/srt/model_executor/model_runner.py": "c6eb0f16c6c579fc4bbe1f1cb7f74c9a5ac5d8b355b7018aab1e6e016a8c1e08",
+      "python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py": "39f73ae29e937ed89206f832435ffd68be4d330a2382c2a22dd0ec6bf454b8c4",
+      "test/registered/kernels/ops/gemm/test_hc_fused_flydsl.py": "77380c5710493c8a831ea20086a5b2b8a40efd0a0c27f529c964bbe719edf833"
+    }
+  },
+  "changed": [
+    "benchmark/kernels/bench_hc_fused_schedule.py",
+    "python/sglang/kernels/ops/gemm/hc_fused_flydsl.py",
+    "test/registered/kernels/ops/gemm/test_hc_fused_flydsl.py"
+  ]
+}

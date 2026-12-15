@@ -1,0 +1,112 @@
+{
+  "state": "passed",
+  "summary_recomputed_identically": true,
+  "path_normalization": "POSIX separators in raw_file_hashes keys only; metric values and file hashes unchanged",
+  "verified_at_utc": "2026-12-15T09:40:50.886081+00:00",
+  "base_sha": "ea20e49577b9e4b9e2990553bb8dcd9e7ef54c89",
+  "candidate_commit": "aca0e3a9f1a63c9d405928e1b831e557069883fc",
+  "archive_sha256": "2986b67026f8fc8dce0225f3effff506971f5b0bd74e9eb99a6ed5ec891eaebb",
+  "verified_files": 218,
+  "performance_samples": 504,
+  "processes": [
+    {
+      "stage": "gpu0-r0-p0-A",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "62396562-6163-3566-3134-626639386631",
+      "max_allocated_bytes": 238620909056,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu0-r0-p1-B",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "62396562-6163-3566-3134-626639386631",
+      "max_allocated_bytes": 238620929536,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu0-r0-p2-B",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "62396562-6163-3566-3134-626639386631",
+      "max_allocated_bytes": 238620909056,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu0-r0-p3-A",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "62396562-6163-3566-3134-626639386631",
+      "max_allocated_bytes": 238620909056,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu1-r1-p0-A",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "37313630-6638-3863-6239-393162643561",
+      "max_allocated_bytes": 238620909056,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu1-r1-p1-B",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "37313630-6638-3863-6239-393162643561",
+      "max_allocated_bytes": 238620929536,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu1-r1-p2-B",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "37313630-6638-3863-6239-393162643561",
+      "max_allocated_bytes": 238620909056,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu1-r1-p3-A",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "37313630-6638-3863-6239-393162643561",
+      "max_allocated_bytes": 238620929536,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu2-r2-p0-A",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "61633765-3336-6339-6366-373533616664",
+      "max_allocated_bytes": 238620929536,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu2-r2-p1-B",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "61633765-3336-6339-6366-373533616664",
+      "max_allocated_bytes": 238620929536,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu2-r2-p2-B",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "61633765-3336-6339-6366-373533616664",
+      "max_allocated_bytes": 238620929536,
+      "max_reserved_bytes": 238974664704
+    },
+    {
+      "stage": "gpu2-r2-p3-A",
+      "exit_code": 0,
+      "samples": 42,
+      "gpu_uuid": "61633765-3336-6339-6366-373533616664",
+      "max_allocated_bytes": 238620929536,
+      "max_reserved_bytes": 238974664704
+    }
+  ],
+  "hc_same_input_checks": 2895,
+  "whole_model_bitwise_status": "inconclusive_due_to_main_repeatability",
+  "scope": "Offline verification by the PR author; not independent review or repository CI."
+}

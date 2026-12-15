@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "prepared_date": "2026-12-15",
+  "base_sha": "ea20e49577b9e4b9e2990553bb8dcd9e7ef54c89",
+  "public_head": "d98e3c3ae8d7aa61e5a60477e1606741a69bd27a",
+  "public_parent": "21b83e264aa2064ad4110b571a31c4bb376dc569",
+  "model_id": "amd/Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8",
+  "model_revision": "bd6e49d9abfe0ce1da53a45593daaee83580035b",
+  "batch_sizes": [
+    1,
+    63,
+    64,
+    65,
+    79,
+    80,
+    81,
+    95,
+    96,
+    97,
+    111,
+    112,
+    113,
+    128
+  ],
+  "input_len": 64,
+  "output_len": 128,
+  "seed": 7100,
+  "rounds": 3,
+  "order": [
+    "A",
+    "B",
+    "B",
+    "A"
+  ],
+  "case_warmups": 1,
+  "case_repeats": 3,
+  "max_total_tokens": 32768,
+  "max_running_requests": 128,
+  "mem_fraction_static": 0.7,
+  "context_length": 8192,
+  "cuda_graph_config": {
+    "decode": {
+      "backend": "full"
+    },
+    "prefill": {
+      "backend": "disabled"
+    }
+  },
+  "fixed_environment": {
+    "SGLANG_ROCM_OPT_QWEN4_FUSED_HC": "1",
+    "SGLANG_USE_AITER": "1",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "MAX_JOBS": "4",
+    "SGLANG_ROCM_GFX950_HC": "0"
+  },
+  "forbidden_environment_prefixes": [
+    "SGLANG_SIMULATE_ACC"
+  ],
+  "forbidden_environment_names": [
+    "SGLANG_OPT_QWEN4_FUSED_HC",
+    "SGLANG_LOG_DECODE_GRAPH_KEY"
+  ],
+  "runtime": {
+    "image_digest": "sha256:7bcd3ee3429c9902b3577d30c429d87dc74afdd9c1ed60748097a32c7921abe7",
+    "gpu_uuid": "32343265-3836-6435-3434-316338656339",
+    "model_path": "/share_nfs/gguasti/hf-cache/models--amd--Qwen3.8-Flash-Next-Quark-MXFP4-AttnFP8-PLEFP8/snapshots/bd6e49d9abfe0ce1da53a45593daaee83580035b",
+    "node": "pit2-p03-g08",
+    "slurm_job": "32781"
+  },
+  "scope": "Full-model native batch benchmark, graphs on. Three matched-GPU ABBA blocks; separate same-input HC parity probes. Whole-model bitwise gate remains inconclusive; no accuracy or HTTP-serving claim.",
+  "max_mamba_cache_size": 640,
+  "candidate_commit": "aca0e3a9f1a63c9d405928e1b831e557069883fc",
+  "numerical_protocol": "Do not promote historical whole-model bitwise failure to a pass. Require native HC tests and candidate HC parity on identical real eager/graph inputs before descriptive full-model timing.",
+  "lanes": [
+    {
+      "card": 0,
+      "uuid": "0xb9ebac5f14bf98f1",
+      "pci": "0000:05:00.0"
+    },
+    {
+      "card": 1,
+      "uuid": "0x7160f88cb991bd5a",
+      "pci": "0000:15:00.0"
+    },
+    {
+      "card": 2,
+      "uuid": "0xac7e36c9cf753afd",
+      "pci": "0000:65:00.0"
+    }
+  ]
+}

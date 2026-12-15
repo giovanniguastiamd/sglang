@@ -1,0 +1,114 @@
+[
+  {
+    "batch": 1,
+    "buckets": [
+      1
+    ],
+    "selected_HC_schedule": false,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 63,
+    "buckets": [
+      64
+    ],
+    "selected_HC_schedule": true,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 64,
+    "buckets": [
+      64
+    ],
+    "selected_HC_schedule": true,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 65,
+    "buckets": [
+      72
+    ],
+    "selected_HC_schedule": false,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 79,
+    "buckets": [
+      80
+    ],
+    "selected_HC_schedule": true,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 80,
+    "buckets": [
+      80
+    ],
+    "selected_HC_schedule": true,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 81,
+    "buckets": [
+      88
+    ],
+    "selected_HC_schedule": false,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 95,
+    "buckets": [
+      96
+    ],
+    "selected_HC_schedule": false,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 96,
+    "buckets": [
+      96
+    ],
+    "selected_HC_schedule": false,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 97,
+    "buckets": [
+      104
+    ],
+    "selected_HC_schedule": false,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 111,
+    "buckets": [
+      112
+    ],
+    "selected_HC_schedule": true,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 112,
+    "buckets": [
+      112
+    ],
+    "selected_HC_schedule": true,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 113,
+    "buckets": [
+      120
+    ],
+    "selected_HC_schedule": false,
+    "graph_decode_forwards": 127
+  },
+  {
+    "batch": 128,
+    "buckets": [
+      128
+    ],
+    "selected_HC_schedule": false,
+    "graph_decode_forwards": 127
+  }
+]

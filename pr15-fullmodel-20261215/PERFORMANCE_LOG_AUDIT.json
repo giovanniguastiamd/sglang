@@ -1,0 +1,90 @@
+{
+  "state": "audit_complete",
+  "rows": [
+    {
+      "stage": "gpu0-r0-p0-A",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu0-r0-p1-B",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu0-r0-p2-B",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu0-r0-p3-A",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu1-r1-p0-A",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu1-r1-p1-B",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu1-r1-p2-B",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu1-r1-p3-A",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu2-r2-p0-A",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu2-r2-p1-B",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu2-r2-p2-B",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    },
+    {
+      "stage": "gpu2-r2-p3-A",
+      "reset_segments": 56,
+      "expected_reset_segments": 56,
+      "late_compile_log_hits": [],
+      "state": "no_visible_late_compile"
+    }
+  ],
+  "scope": "Visible log markers only; no claim to observe every compiler cache or asynchronous operation"
+}
